@@ -10,7 +10,7 @@ builder.Services.AddSingleton<FrameStreamService>();
 var app = builder.Build();
 
 // Allow serving files from wwwroot
-app.UseDefaultFiles();
+app.UseDefaultFiles()
 app.UseStaticFiles()
 
 // Map SignalR hub endpoint
