@@ -1,4 +1,4 @@
-﻿
+
 
 Professional Project Summary
 This project implements a real-time telemetry streaming dashboard using C#, ASP.NET Core, SignalR, and WebSockets. The system simulates frame-level data produced by an AI-driven vision system and streams live telemetry metrics from the backend server to a browser-based dashboard.
@@ -10,7 +10,7 @@ System Architecture Overview
 The application follows a real-time streaming pipeline:
 Telemetry Generator (FrameStreamService)
            ↓
-       SignalR Hub
+       SignalR Hu
            ↓
      ASP.NET Core Server
            ↓
