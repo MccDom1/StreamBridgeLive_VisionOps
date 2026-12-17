@@ -16,7 +16,7 @@ Telemetry Generator (FrameStreamService)
            ↓
      WebSocket Connection
            ↓
-     Browser Dashboard
+     Browser Dashboar
 Data Flow
 The backend service generates simulated telemetry data.
 
