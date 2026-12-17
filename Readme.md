@@ -10,7 +10,7 @@ System Architecture Overview
 The application follows a real-time streaming pipeline:
 Telemetry Generator (FrameStreamService)
            ↓
-       SignalR Hu
+       SignalR Hub
            ↓
      ASP.NET Core Server
            ↓
