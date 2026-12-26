@@ -12,7 +12,7 @@ Telemetry Generator (FrameStreamService)
            ↓
        SignalR Hub
            ↓
-     ASP.NET Core Server
+     ASP.NET Core Serve
            ↓
      WebSocket Connection
            ↓
